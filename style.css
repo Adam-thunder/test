@@ -1,0 +1,58 @@
+body {
+  font-family: Poppins, sans-serif;
+  background: #fff;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.2rem;
+}
+
+form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid #fac017;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+}
+
+label {
+  font-weight: 600;
+  margin-top: 1rem;
+  display: block;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.3rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #e33c2a, #b12317);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+}
+
+.hidden { 
+  display: none; 
+}
+
+.note {
+  background: #fff8e6;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-top: 1rem;
+  border: 1px solid #fac017;
+  font-size: 0.9rem;
+}

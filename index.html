@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basketball Registration · SPORTIVA 2K26</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Basketball Team Registration</h1>
+
+  <!-- REGISTRATION FORM -->
+  <form id="registrationForm">
+
+    <label>College Name</label>
+    <input required>
+
+    <label>Coach Name</label>
+    <input required>
+
+    <label>Coach Number</label>
+    <input required>
+
+    <label>Captain Name</label>
+    <input required>
+
+    <label>Captain Email</label>
+    <input type="email" required>
+
+    <label>Upload Captain ID</label>
+    <input type="file" accept="image/*" required>
+
+    <label>Team Members</label>
+    <textarea rows="5" required></textarea>
+
+    <label>
+      <input type="checkbox" required> I agree to all rules
+    </label>
+
+    <button type="submit">Proceed to Payment</button>
+  </form>
+
+  <!-- PAYMENT SECTION -->
+  <form id="paymentForm" class="hidden">
+
+    <div class="note">
+      <strong>Entry Fee:</strong> ₹500<br>
+      Pay via UPI and upload screenshot.
+    </div>
+
+    <button type="button" onclick="payUPI()">Pay via UPI</button>
+
+    <label>Upload Payment Screenshot</label>
+    <input type="file" accept="image/*" required>
+
+    <input type="hidden" value="Pending Verification">
+
+    <button type="submit">Submit for Verification</button>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
